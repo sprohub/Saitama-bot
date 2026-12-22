@@ -10,7 +10,7 @@
     "plugins": "plugins"
   },
   "scripts": {
-  "start": "node index.js"
+    "start": "node index.js"
   },
   "homepage": "https://github.com/ElvigilanteDv/Hinata-Bot",
   "author": {
@@ -26,7 +26,7 @@
   "license": "MIT-LICENSE",
   "dependencies": {
     "@hapi/boom": "^10.0.1",
-    "@whiskeysockets/baileys": "github:Edward-oficial/bails.git",
+    "@whiskeysockets/baileys": "github:russellxz/ultra-baileys",
     "awesome-phonenumber": "^3.4.0",
     "axios": "^1.1.2",
     "acrcloud": "^1.4.0",
